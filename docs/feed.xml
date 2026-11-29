@@ -11,7 +11,42 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 28 Nov 2026 09:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:30:14 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — November 29, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Heads up: switching plans wipes your unused free reset
+  https://support.claude.com/en/articles/17007452-what-is-a-limit-reset
+  https://www.reddit.com/r/ClaudeAI/comments/1y8fnba/heads_up_switching_plans_wipes_your_unused_free/
+
+• Opus 4.8 fast mode stops working on 30 Nov: a fast request returns an error
+  https://platform.claude.com/docs/en/build-with-claude/fast-mode
+  https://www.reddit.com/r/ClaudeCode/comments/1y8et1j/opus_48_fast_mode_stops_working_on_30_nov_a_fast/
+
+• Claude can install artifacts as desktop apps now, so I built a math tutor for when I can&apos;t help with my daughter&apos;s homework
+  https://support.claude.com/en/articles/12138966-release-notes
+  https://www.reddit.com/r/ClaudeAI/comments/1y8el5c/claude_can_install_artifacts_as_desktop_apps_now/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Heads up: switching plans wipes your unused free reset
+  https://support.claude.com/en/articles/17007452-what-is-a-limit-reset
+  https://www.reddit.com/r/ClaudeAI/comments/1y8fnba/heads_up_switching_plans_wipes_your_unused_free/
+
+• Opus 4.8 fast mode stops working on 30 Nov: a fast request returns an error
+  https://platform.claude.com/docs/en/build-with-claude/fast-mode
+  https://www.reddit.com/r/ClaudeCode/comments/1y8et1j/opus_48_fast_mode_stops_working_on_30_nov_a_fast/
+
+• Claude can install artifacts as desktop apps now, so I built a math tutor for when I can&apos;t help with my daughter&apos;s homework
+  https://support.claude.com/en/articles/12138966-release-notes
+  https://www.reddit.com/r/ClaudeAI/comments/1y8el5c/claude_can_install_artifacts_as_desktop_apps_now/]]></itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 19:30:01 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261129-1930.mp3" length="1615874" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261129-1930</guid>
+      <itunes:duration>1:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — November 28, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1550,49 +1585,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261030-1830.mp3" length="2073121" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261030-1830</guid>
       <itunes:duration>2:09</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — October 30, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Claude Code `v2.1.314`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.314
-
-• opencode `process-daemon-v0.4.0`
-  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.4.0
-
-• Codex `rust-v0.166.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.166.0
-
-• opencode `v2.2.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.2
-
-• If you haven’t noticed yet, you can select your effort level AND ultracode now
-  https://github.com/anthropics/claude-code/releases
-  https://www.reddit.com/r/ClaudeAI/comments/1xiz51m/if_you_havent_noticed_yet_you_can_select_your/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Claude Code `v2.1.314`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.314
-
-• opencode `process-daemon-v0.4.0`
-  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.4.0
-
-• Codex `rust-v0.166.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.166.0
-
-• opencode `v2.2.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.2
-
-• If you haven’t noticed yet, you can select your effort level AND ultracode now
-  https://github.com/anthropics/claude-code/releases
-  https://www.reddit.com/r/ClaudeAI/comments/1xiz51m/if_you_havent_noticed_yet_you_can_select_your/]]></itunes:summary>
-      <pubDate>Fri, 30 Oct 2026 08:00:01 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261030-0800.mp3" length="3704416" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261030-0800</guid>
-      <itunes:duration>3:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
