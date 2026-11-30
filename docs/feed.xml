@@ -11,7 +11,32 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 29 Nov 2026 19:30:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:27 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — November 30, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• opencode `v2.4.3`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.3
+
+• MCP is Now Compatible with Skills.
+  https://github.com/anthropics/claude-code/releases
+  https://www.reddit.com/r/ClaudeAI/comments/1y8wk2z/mcp_is_now_compatible_with_skills/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• opencode `v2.4.3`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.3
+
+• MCP is Now Compatible with Skills.
+  https://github.com/anthropics/claude-code/releases
+  https://www.reddit.com/r/ClaudeAI/comments/1y8wk2z/mcp_is_now_compatible_with_skills/]]></itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 09:00:03 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261130-0900.mp3" length="2828791" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261130-0900</guid>
+      <itunes:duration>2:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — November 29, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1532,59 +1557,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261031-0800.mp3" length="4815351" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261031-0800</guid>
       <itunes:duration>5:01</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — October 30, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Anthropic renames Max5 and Max20 and removes 5h limits for Max20
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeAI/comments/1xjlvlc/anthropic_renames_max5_and_max20_and_removes_5h/
-
-• Max Plans renamed. 20x is now Ultra. No more 5 hour limit.
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeCode/comments/1xjm3ah/max_plans_renamed_20x_is_now_ultra_no_more_5_hour/
-
-• opencode `v2.2.4`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.4
-
-• OpenAI: Elevated errors for GPT Image 2 API image edits
-  https://status.openai.com
-
-• opencode `v2.2.3`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.3
-
-• Claude code subscription is now available in Opencode!
-  https://github.com/sst/opencode/releases
-  https://www.reddit.com/r/ClaudeCode/comments/1xjmcio/claude_code_subscription_is_now_available_in/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Anthropic renames Max5 and Max20 and removes 5h limits for Max20
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeAI/comments/1xjlvlc/anthropic_renames_max5_and_max20_and_removes_5h/
-
-• Max Plans renamed. 20x is now Ultra. No more 5 hour limit.
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeCode/comments/1xjm3ah/max_plans_renamed_20x_is_now_ultra_no_more_5_hour/
-
-• opencode `v2.2.4`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.4
-
-• OpenAI: Elevated errors for GPT Image 2 API image edits
-  https://status.openai.com
-
-• opencode `v2.2.3`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.3
-
-• Claude code subscription is now available in Opencode!
-  https://github.com/sst/opencode/releases
-  https://www.reddit.com/r/ClaudeCode/comments/1xjmcio/claude_code_subscription_is_now_available_in/]]></itunes:summary>
-      <pubDate>Fri, 30 Oct 2026 18:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261030-1830.mp3" length="2073121" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261030-1830</guid>
-      <itunes:duration>2:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
