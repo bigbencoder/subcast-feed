@@ -11,7 +11,44 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 1, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Amazon releases Ergo, a frontier open weight model: 1.1T MoE, 55B active, 1M context
+  https://huggingface.co/Amazon-FMR/Ergo
+  https://www.reddit.com/r/singularity/comments/1yaa6d8/amazon_releases_ergo_a_frontier_open_weight_model/
+
+• OpenAI: Degraded performance with Dots and Chat
+  https://status.openai.com
+
+• OpenAI: Degarded performance with Dots and Chat
+  https://status.openai.com
+
+• OpenAI: Elevated errors with ChatGPT conversations and Codex thread creation and resumption
+  https://status.openai.com]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Amazon releases Ergo, a frontier open weight model: 1.1T MoE, 55B active, 1M context
+  https://huggingface.co/Amazon-FMR/Ergo
+  https://www.reddit.com/r/singularity/comments/1yaa6d8/amazon_releases_ergo_a_frontier_open_weight_model/
+
+• OpenAI: Degraded performance with Dots and Chat
+  https://status.openai.com
+
+• OpenAI: Degarded performance with Dots and Chat
+  https://status.openai.com
+
+• OpenAI: Elevated errors with ChatGPT conversations and Codex thread creation and resumption
+  https://status.openai.com]]></itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 19:30:03 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261201-1930.mp3" length="1459975" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261201-1930</guid>
+      <itunes:duration>1:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 1, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1494,25 +1531,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261102-1930.mp3" length="1352142" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261102-1930</guid>
       <itunes:duration>1:24</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 2, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Claude Code 2.1.316: subagent effort is now its own setting, ultrathink gets a kill switch, Opus 4.8 fast mode goes away Nov 30
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.316
-  https://www.reddit.com/r/ClaudeCode/comments/1xlgb5q/claude_code_21316_subagent_effort_is_now_its_own/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Claude Code 2.1.316: subagent effort is now its own setting, ultrathink gets a kill switch, Opus 4.8 fast mode goes away Nov 30
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.316
-  https://www.reddit.com/r/ClaudeCode/comments/1xlgb5q/claude_code_21316_subagent_effort_is_now_its_own/]]></itunes:summary>
-      <pubDate>Mon, 02 Nov 2026 09:00:01 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261102-0900.mp3" length="2488155" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261102-0900</guid>
-      <itunes:duration>2:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
