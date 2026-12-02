@@ -11,7 +11,56 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:28 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 2, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Discussion Hub for new Claude incident: Degraded performance on claude.ai and platform.claude.com on Dec 2, 2026
+  https://stspg.io/k6j638b4nthq
+  https://www.reddit.com/r/ClaudeAI/comments/1yaohog/discussion_hub_for_new_claude_incident_degraded/
+
+• Anthropic: Delays in the arrival of purchased Claude credits
+  https://status.anthropic.com
+
+• Anthropic: Degraded performance on claude.ai and platform.claude.com
+  https://stspg.io/k6j638b4nthq
+
+• Codex `rust-v0.173.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.173.0
+
+• OpenAI: Elevated errors with ChatGPT conversations
+  https://status.openai.com
+
+• Claude Code `v2.1.334`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.334]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Discussion Hub for new Claude incident: Degraded performance on claude.ai and platform.claude.com on Dec 2, 2026
+  https://stspg.io/k6j638b4nthq
+  https://www.reddit.com/r/ClaudeAI/comments/1yaohog/discussion_hub_for_new_claude_incident_degraded/
+
+• Anthropic: Delays in the arrival of purchased Claude credits
+  https://status.anthropic.com
+
+• Anthropic: Degraded performance on claude.ai and platform.claude.com
+  https://stspg.io/k6j638b4nthq
+
+• Codex `rust-v0.173.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.173.0
+
+• OpenAI: Elevated errors with ChatGPT conversations
+  https://status.openai.com
+
+• Claude Code `v2.1.334`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.334]]></itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 09:00:01 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261202-0900.mp3" length="3622914" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261202-0900</guid>
+      <itunes:duration>3:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 1, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1504,33 +1553,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261103-0900.mp3" length="3598254" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261103-0900</guid>
       <itunes:duration>3:45</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 2, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Max 20x is now Ultra and the 5 hour limit is gone (for verified accounts)
-  https://support.claude.com/en/articles/17728952
-  https://www.reddit.com/r/ClaudeAI/comments/1xlwotm/max_20x_is_now_ultra_and_the_5_hour_limit_is_gone/
-
-• 🚀 Jev-style decisions for IMAGES are here: Fovea-4B, an open 4B model leading on ImageJev tasks (Apache-2.0)
-  https://huggingface.co/Sivasuthan/fovea-4b
-  https://www.reddit.com/r/singularity/comments/1xltc0t/jevstyle_decisions_for_images_are_here_fovea4b_an/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Max 20x is now Ultra and the 5 hour limit is gone (for verified accounts)
-  https://support.claude.com/en/articles/17728952
-  https://www.reddit.com/r/ClaudeAI/comments/1xlwotm/max_20x_is_now_ultra_and_the_5_hour_limit_is_gone/
-
-• 🚀 Jev-style decisions for IMAGES are here: Fovea-4B, an open 4B model leading on ImageJev tasks (Apache-2.0)
-  https://huggingface.co/Sivasuthan/fovea-4b
-  https://www.reddit.com/r/singularity/comments/1xltc0t/jevstyle_decisions_for_images_are_here_fovea4b_an/]]></itunes:summary>
-      <pubDate>Mon, 02 Nov 2026 19:30:02 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261102-1930.mp3" length="1352142" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261102-1930</guid>
-      <itunes:duration>1:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
