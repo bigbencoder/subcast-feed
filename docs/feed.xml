@@ -11,7 +11,30 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:26 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 3, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• opencode `v2.4.4`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.4
+
+• Claude Code `v2.1.335`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.335]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• opencode `v2.4.4`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.4
+
+• Claude Code `v2.1.335`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.335]]></itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 09:00:01 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261203-0900.mp3" length="3007260" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261203-0900</guid>
+      <itunes:duration>3:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 2, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1500,59 +1523,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261104-0900.mp3" length="3158979" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261104-0900</guid>
       <itunes:duration>3:17</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 3, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Claude Teams plans now come with a weekly limit
-  https://support.claude.com/en/articles/9266767-what-is-the-team-plan
-  https://www.reddit.com/r/ClaudeCode/comments/1xmeozw/claude_teams_plans_now_come_with_a_weekly_limit/
-
-• PSA if you have a banked reset from Claude Duet and downgrade from Ultra &gt; Max, they take your reset away
-  https://support.claude.com/en/articles/17007452-what-is-a-limit-reset
-  https://www.reddit.com/r/ClaudeCode/comments/1xm7meb/psa_if_you_have_a_banked_reset_from_claude_duet/
-
-• Ollama `v0.40.14`
-  https://github.com/ollama/ollama/releases/tag/v0.40.14
-
-• OpenAI: File upload errors in ChatGPT
-  https://status.openai.com
-
-• Claude Code `v2.1.317`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.317
-
-• Anthropic added “message threads” to the Messages API (public beta): send the conversation once, then only new messages. Already on by default in Claude Code
-  https://platform.claude.com/docs/en/release-notes/api
-  https://www.reddit.com/r/ClaudeAI/comments/1xmh012/anthropic_added_message_threads_to_the_messages/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Claude Teams plans now come with a weekly limit
-  https://support.claude.com/en/articles/9266767-what-is-the-team-plan
-  https://www.reddit.com/r/ClaudeCode/comments/1xmeozw/claude_teams_plans_now_come_with_a_weekly_limit/
-
-• PSA if you have a banked reset from Claude Duet and downgrade from Ultra &gt; Max, they take your reset away
-  https://support.claude.com/en/articles/17007452-what-is-a-limit-reset
-  https://www.reddit.com/r/ClaudeCode/comments/1xm7meb/psa_if_you_have_a_banked_reset_from_claude_duet/
-
-• Ollama `v0.40.14`
-  https://github.com/ollama/ollama/releases/tag/v0.40.14
-
-• OpenAI: File upload errors in ChatGPT
-  https://status.openai.com
-
-• Claude Code `v2.1.317`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.317
-
-• Anthropic added “message threads” to the Messages API (public beta): send the conversation once, then only new messages. Already on by default in Claude Code
-  https://platform.claude.com/docs/en/release-notes/api
-  https://www.reddit.com/r/ClaudeAI/comments/1xmh012/anthropic_added_message_threads_to_the_messages/]]></itunes:summary>
-      <pubDate>Tue, 03 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261103-0900.mp3" length="3598254" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261103-0900</guid>
-      <itunes:duration>3:45</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
