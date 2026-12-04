@@ -11,7 +11,30 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:30:13 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 4, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Intermittent errors starting and resuming Codex Cloud tasks
+  https://status.openai.com
+
+• Claude Code `v2.1.337`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.337]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Intermittent errors starting and resuming Codex Cloud tasks
+  https://status.openai.com
+
+• Claude Code `v2.1.337`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.337]]></itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261204-1930.mp3" length="1446600" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261204-1930</guid>
+      <itunes:duration>1:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 4, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1522,25 +1545,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261105-0900.mp3" length="2784070" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261105-0900</guid>
       <itunes:duration>2:54</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 4, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• TIL you can manage Claude Code skills like project dependencies using APM
-  https://github.com/microsoft/apm
-  https://www.reddit.com/r/ClaudeAI/comments/1xnm8x2/til_you_can_manage_claude_code_skills_like/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• TIL you can manage Claude Code skills like project dependencies using APM
-  https://github.com/microsoft/apm
-  https://www.reddit.com/r/ClaudeAI/comments/1xnm8x2/til_you_can_manage_claude_code_skills_like/]]></itunes:summary>
-      <pubDate>Wed, 04 Nov 2026 19:30:02 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261104-1930.mp3" length="1170747" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261104-1930</guid>
-      <itunes:duration>1:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
