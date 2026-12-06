@@ -11,7 +11,30 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:08:52 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 5, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated errors in ChatGPT conversations
+  https://status.openai.com
+
+• OpenAI: Elevated error rates in the Agents API
+  https://status.openai.com]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated errors in ChatGPT conversations
+  https://status.openai.com
+
+• OpenAI: Elevated error rates in the Agents API
+  https://status.openai.com]]></itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 00:08:43 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261206-0008.mp3" length="856442" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261206-0008</guid>
+      <itunes:duration>0:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 5, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1516,35 +1539,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261106-0900.mp3" length="2275413" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261106-0900</guid>
       <itunes:duration>2:22</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 5, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• openai-models: `gpt-6-cyber`
-  https://platform.openai.com/docs/models
-
-• opencode `process-daemon-v0.5.0`
-  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.5.0
-
-• OpenAI: ChatGPT Issues
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• openai-models: `gpt-6-cyber`
-  https://platform.openai.com/docs/models
-
-• opencode `process-daemon-v0.5.0`
-  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.5.0
-
-• OpenAI: ChatGPT Issues
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Thu, 05 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261105-1930.mp3" length="1202094" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261105-1930</guid>
-      <itunes:duration>1:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
