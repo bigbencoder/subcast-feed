@@ -11,7 +11,30 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 06 Dec 2026 00:08:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:18 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 6, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Delayed sign-in verification in ChatGPT
+  https://status.openai.com
+
+• OpenAI: Elevated errors in ChatGPT conversations
+  https://status.openai.com]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Delayed sign-in verification in ChatGPT
+  https://status.openai.com
+
+• OpenAI: Elevated errors in ChatGPT conversations
+  https://status.openai.com]]></itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261206-0900.mp3" length="1273565" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261206-0900</guid>
+      <itunes:duration>1:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 5, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1510,35 +1533,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261106-1930.mp3" length="1798104" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261106-1930</guid>
       <itunes:duration>1:52</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 6, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• OpenAI: ChatGPT Work and Dots Errors
-  https://status.openai.com
-
-• Ollama `v0.40.15`
-  https://github.com/ollama/ollama/releases/tag/v0.40.15
-
-• Codex `rust-v0.167.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.167.0]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• OpenAI: ChatGPT Work and Dots Errors
-  https://status.openai.com
-
-• Ollama `v0.40.15`
-  https://github.com/ollama/ollama/releases/tag/v0.40.15
-
-• Codex `rust-v0.167.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.167.0]]></itunes:summary>
-      <pubDate>Fri, 06 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261106-0900.mp3" length="2275413" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261106-0900</guid>
-      <itunes:duration>2:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
