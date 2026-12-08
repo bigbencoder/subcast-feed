@@ -11,7 +11,38 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 19:30:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:32 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 8, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• opencode `v2.4.6`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.6
+
+• Claude Code `v2.1.339`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+
+• Claude Code 2.1.339 (Dec 7): Remote Control now asks before turning on by default, live command output, Haiku 5.5 on Bedrock/Vertex/Foundry
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+  https://www.reddit.com/r/ClaudeAI/comments/1yfs75o/claude_code_21339_dec_7_remote_control_now_asks/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• opencode `v2.4.6`
+  https://github.com/anomalyco/opencode/releases/tag/v2.4.6
+
+• Claude Code `v2.1.339`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+
+• Claude Code 2.1.339 (Dec 7): Remote Control now asks before turning on by default, live command output, Haiku 5.5 on Bedrock/Vertex/Foundry
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+  https://www.reddit.com/r/ClaudeAI/comments/1yfs75o/claude_code_21339_dec_7_remote_control_now_asks/]]></itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261208-0900.mp3" length="3178623" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261208-0900</guid>
+      <itunes:duration>3:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 7, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1498,31 +1529,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261108-1930.mp3" length="1477947" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261108-1930</guid>
       <itunes:duration>1:32</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 8, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Anthropic: Degraded performance for Claude Fable 5.1
-  https://stspg.io/3m3q1nwb142k
-
-• Claude Code 2.1.319: new denyInsteadOfPrompting setting, MCP tasks go to the background, /loop behavior change
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.319
-  https://www.reddit.com/r/ClaudeCode/comments/1xqnp0x/claude_code_21319_new_denyinsteadofprompting/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Anthropic: Degraded performance for Claude Fable 5.1
-  https://stspg.io/3m3q1nwb142k
-
-• Claude Code 2.1.319: new denyInsteadOfPrompting setting, MCP tasks go to the background, /loop behavior change
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.319
-  https://www.reddit.com/r/ClaudeCode/comments/1xqnp0x/claude_code_21319_new_denyinsteadofprompting/]]></itunes:summary>
-      <pubDate>Sun, 08 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261108-0900.mp3" length="2818342" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261108-0900</guid>
-      <itunes:duration>2:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
