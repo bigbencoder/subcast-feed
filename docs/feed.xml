@@ -11,7 +11,46 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:30:19 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 8, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Anthropic has updated their usage policy: &apos;...prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.&apos;
+  https://www.anthropic.com/legal/aup
+  https://www.reddit.com/r/singularity/comments/1yg38a3/anthropic_has_updated_their_usage_policy_prohibit/
+
+• Muse ember 1.1 is out. Free for the next week on the Meta Model API
+  https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1
+  https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/
+
+• opencode `cli-rs-v0.1.0-preview.2`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2
+
+• opencode `cli-rs-v0.1.0-preview.1`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Anthropic has updated their usage policy: &apos;...prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.&apos;
+  https://www.anthropic.com/legal/aup
+  https://www.reddit.com/r/singularity/comments/1yg38a3/anthropic_has_updated_their_usage_policy_prohibit/
+
+• Muse ember 1.1 is out. Free for the next week on the Meta Model API
+  https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1
+  https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/
+
+• opencode `cli-rs-v0.1.0-preview.2`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2
+
+• opencode `cli-rs-v0.1.0-preview.1`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1]]></itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 19:30:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261208-1930.mp3" length="1488396" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261208-1930</guid>
+      <itunes:duration>1:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 8, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1498,37 +1537,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261109-0900.mp3" length="1684419" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261109-0900</guid>
       <itunes:duration>1:45</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 8, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• OpenAI: Elevated errors with image generation
-  https://status.openai.com
-
-• Anthropic: Degraded performance for Claude Fable 5.1
-  https://status.anthropic.com
-
-• Claude Code 2.1.319: new denyInsteadOfPrompting setting, MCP tasks go to the background, /loop behavior change
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.319
-  https://www.reddit.com/r/ClaudeAI/comments/1xqvimf/claude_code_21319_new_denyinsteadofprompting/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• OpenAI: Elevated errors with image generation
-  https://status.openai.com
-
-• Anthropic: Degraded performance for Claude Fable 5.1
-  https://status.anthropic.com
-
-• Claude Code 2.1.319: new denyInsteadOfPrompting setting, MCP tasks go to the background, /loop behavior change
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.319
-  https://www.reddit.com/r/ClaudeAI/comments/1xqvimf/claude_code_21319_new_denyinsteadofprompting/]]></itunes:summary>
-      <pubDate>Sun, 08 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261108-1930.mp3" length="1477947" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261108-1930</guid>
-      <itunes:duration>1:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
