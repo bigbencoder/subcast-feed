@@ -11,7 +11,24 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:30:15 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 9, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• opencode `cli-rs-v0.1.0-preview.4`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• opencode `cli-rs-v0.1.0-preview.4`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4]]></itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 19:30:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261209-1930.mp3" length="861875" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261209-1930</guid>
+      <itunes:duration>0:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 9, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1536,37 +1553,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261110-0900.mp3" length="3926352" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261110-0900</guid>
       <itunes:duration>4:05</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 9, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• anthropic-models: `claude-fable-5-2`
-  https://docs.anthropic.com/en/docs/about-claude/models/overview
-
-• Meta | Introducing Our Smallest, Most Efficient Model: Muse Ember
-  https://research.meta.ai/blog/muse-ember
-  https://www.reddit.com/r/singularity/comments/1xrzjs7/meta_introducing_our_smallest_most_efficient/
-
-• OpenAI: Elevated ChatGPT Conversation Errors
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• anthropic-models: `claude-fable-5-2`
-  https://docs.anthropic.com/en/docs/about-claude/models/overview
-
-• Meta | Introducing Our Smallest, Most Efficient Model: Muse Ember
-  https://research.meta.ai/blog/muse-ember
-  https://www.reddit.com/r/singularity/comments/1xrzjs7/meta_introducing_our_smallest_most_efficient/
-
-• OpenAI: Elevated ChatGPT Conversation Errors
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Mon, 09 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261109-1930.mp3" length="1115577" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261109-1930</guid>
-      <itunes:duration>1:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
