@@ -11,7 +11,38 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 10, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Can’t open Codex or OpenAI website
+  https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN
+  https://www.reddit.com/r/codex/comments/1yhkflq/cant_open_codex_or_openai_website/
+
+• OpenAI: Elevated errors with ChatGPT web and Codex Web
+  https://status.openai.com
+
+• OpenAI: Elevated errors with ChatGPT web conversations, Dots, and ChatGPT Work
+  https://status.openai.com]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Can’t open Codex or OpenAI website
+  https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN
+  https://www.reddit.com/r/codex/comments/1yhkflq/cant_open_codex_or_openai_website/
+
+• OpenAI: Elevated errors with ChatGPT web and Codex Web
+  https://status.openai.com
+
+• OpenAI: Elevated errors with ChatGPT web conversations, Dots, and ChatGPT Work
+  https://status.openai.com]]></itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 19:30:04 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261210-1930.mp3" length="1517653" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261210-1930</guid>
+      <itunes:duration>1:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 10, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1454,51 +1485,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261111-0900.mp3" length="3428981" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261111-0900</guid>
       <itunes:duration>3:34</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 10, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• openai-models: `gpt-live-1`
-  https://platform.openai.com/docs/models
-
-• Claude Fable 5.2 is out at $8/$40 per million tokens. The API changes worth checking before you switch
-  https://platform.claude.com/docs/en/about-claude/models/overview
-  https://www.reddit.com/r/ClaudeAI/comments/1xshu6a/claude_fable_52_is_out_at_840_per_million_tokens/
-
-• OpenAI: Elevated error rates with some U.S. business Mastercards
-  https://status.openai.com
-
-• opencode `v2.2.7`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.7
-
-• New in Claude: Sheets and Whiteboard
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeAI/comments/1xsuc07/new_in_claude_sheets_and_whiteboard/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• openai-models: `gpt-live-1`
-  https://platform.openai.com/docs/models
-
-• Claude Fable 5.2 is out at $8/$40 per million tokens. The API changes worth checking before you switch
-  https://platform.claude.com/docs/en/about-claude/models/overview
-  https://www.reddit.com/r/ClaudeAI/comments/1xshu6a/claude_fable_52_is_out_at_840_per_million_tokens/
-
-• OpenAI: Elevated error rates with some U.S. business Mastercards
-  https://status.openai.com
-
-• opencode `v2.2.7`
-  https://github.com/anomalyco/opencode/releases/tag/v2.2.7
-
-• New in Claude: Sheets and Whiteboard
-  https://claude.com/pricing
-  https://www.reddit.com/r/ClaudeAI/comments/1xsuc07/new_in_claude_sheets_and_whiteboard/]]></itunes:summary>
-      <pubDate>Tue, 10 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261110-1930.mp3" length="2027146" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261110-1930</guid>
-      <itunes:duration>2:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
