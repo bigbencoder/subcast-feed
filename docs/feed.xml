@@ -11,7 +11,64 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:40 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 11, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Proton Releases Free Privacy-Focused AI Coding Agent &apos;Lumo Code,&apos; Challenging Claude Code&apos;s Market Dominance
+  https://proton.me/blog/lumo-code-api
+  https://www.reddit.com/r/singularity/comments/1yi0dtl/proton_releases_free_privacyfocused_ai_coding/
+
+• Discussion Hub for new Claude incident: Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode on Dec 11, 2026
+  https://status.claude.com/incidents/ny2cxjf1b0hr
+  https://www.reddit.com/r/ClaudeAI/comments/1yhygqr/discussion_hub_for_new_claude_incident_elevated/
+
+• OpenAI: Elevated errors with Codex and ChatGPT conversations
+  https://status.openai.com
+
+• Codex `rust-v0.177.1`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.1
+
+• Codex `rust-v0.176.1`
+  https://github.com/openai/codex/releases/tag/rust-v0.176.1
+
+• Codex `rust-v0.177.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.0
+
+• Claude Code `v2.1.345`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.345]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Proton Releases Free Privacy-Focused AI Coding Agent &apos;Lumo Code,&apos; Challenging Claude Code&apos;s Market Dominance
+  https://proton.me/blog/lumo-code-api
+  https://www.reddit.com/r/singularity/comments/1yi0dtl/proton_releases_free_privacyfocused_ai_coding/
+
+• Discussion Hub for new Claude incident: Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode on Dec 11, 2026
+  https://status.claude.com/incidents/ny2cxjf1b0hr
+  https://www.reddit.com/r/ClaudeAI/comments/1yhygqr/discussion_hub_for_new_claude_incident_elevated/
+
+• OpenAI: Elevated errors with Codex and ChatGPT conversations
+  https://status.openai.com
+
+• Codex `rust-v0.177.1`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.1
+
+• Codex `rust-v0.176.1`
+  https://github.com/openai/codex/releases/tag/rust-v0.176.1
+
+• Codex `rust-v0.177.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.0
+
+• Claude Code `v2.1.345`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.345]]></itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261211-0900.mp3" length="4773137" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261211-0900</guid>
+      <itunes:duration>4:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 10, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1436,55 +1493,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261112-0900.mp3" length="3153546" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261112-0900</guid>
       <itunes:duration>3:17</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 11, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Qwen 4 Max Preview released
-  https://x.com/Alibaba_Qwen/status/2120335993643684315
-  https://www.reddit.com/r/singularity/comments/1xt5qc3/qwen_4_max_preview_released/
-
-• Discussion Hub for new Claude incident: Elevated errors on Fable 52 and Mythos 52 on Nov 10, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xszs5l/discussion_hub_for_new_claude_incident_elevated/
-
-• Gemini Carbon out now while we wait for 6.2 Astra
-  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
-  https://www.reddit.com/r/codex/comments/1xsy6u3/gemini_carbon_out_now_while_we_wait_for_62_astra/
-
-• Codex `rust-v0.167.1`
-  https://github.com/openai/codex/releases/tag/rust-v0.167.1
-
-• Claude can now open apps like Asana, Canva and Vercel inside the chat and work in them (rolling out, all plans)
-  https://support.claude.com/en/articles/13454812/use-interactive-connectors-in-claude
-  https://www.reddit.com/r/ClaudeAI/comments/1xt7krc/claude_can_now_open_apps_like_asana_canva_and/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Qwen 4 Max Preview released
-  https://x.com/Alibaba_Qwen/status/2120335993643684315
-  https://www.reddit.com/r/singularity/comments/1xt5qc3/qwen_4_max_preview_released/
-
-• Discussion Hub for new Claude incident: Elevated errors on Fable 52 and Mythos 52 on Nov 10, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xszs5l/discussion_hub_for_new_claude_incident_elevated/
-
-• Gemini Carbon out now while we wait for 6.2 Astra
-  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
-  https://www.reddit.com/r/codex/comments/1xsy6u3/gemini_carbon_out_now_while_we_wait_for_62_astra/
-
-• Codex `rust-v0.167.1`
-  https://github.com/openai/codex/releases/tag/rust-v0.167.1
-
-• Claude can now open apps like Asana, Canva and Vercel inside the chat and work in them (rolling out, all plans)
-  https://support.claude.com/en/articles/13454812/use-interactive-connectors-in-claude
-  https://www.reddit.com/r/ClaudeAI/comments/1xt7krc/claude_can_now_open_apps_like_asana_canva_and/]]></itunes:summary>
-      <pubDate>Wed, 11 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261111-0900.mp3" length="3428981" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261111-0900</guid>
-      <itunes:duration>3:34</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
