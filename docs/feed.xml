@@ -11,7 +11,58 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 11 Dec 2026 19:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:32 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 12, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• 6.3 Astra seems to have the promised 3x limits vs 6.2 Astra
+  https://learn.chatgpt.com/docs/pricing
+  https://www.reddit.com/r/codex/comments/1yiy5aa/63_astra_seems_to_have_the_promised_3x_limits_vs/
+
+• Codex `rust-v0.177.3`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.3
+
+• opencode `process-daemon-v0.6.1`
+  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1
+
+• Claude Code `v2.1.346`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.346
+
+• opencode `cli-rs-v0.1.0-preview.6`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6
+
+• Astra 6.3 supports audio and video input
+  https://developers.openai.com/api/docs/models/gpt-6.3-astra
+  https://www.reddit.com/r/codex/comments/1yiu6gn/astra_63_supports_audio_and_video_input/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• 6.3 Astra seems to have the promised 3x limits vs 6.2 Astra
+  https://learn.chatgpt.com/docs/pricing
+  https://www.reddit.com/r/codex/comments/1yiy5aa/63_astra_seems_to_have_the_promised_3x_limits_vs/
+
+• Codex `rust-v0.177.3`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.3
+
+• opencode `process-daemon-v0.6.1`
+  https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1
+
+• Claude Code `v2.1.346`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.346
+
+• opencode `cli-rs-v0.1.0-preview.6`
+  https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6
+
+• Astra 6.3 supports audio and video input
+  https://developers.openai.com/api/docs/models/gpt-6.3-astra
+  https://www.reddit.com/r/codex/comments/1yiu6gn/astra_63_supports_audio_and_video_input/]]></itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 09:00:04 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261212-0900.mp3" length="3844014" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261212-0900</guid>
+      <itunes:duration>4:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 11, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1454,43 +1505,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261113-0900.mp3" length="4345147" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261113-0900</guid>
       <itunes:duration>4:32</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 12, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors affecting the Microsoft 365 connector on Nov 12, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xujm6h/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Elevated errors affecting the Microsoft 365 connector
-  https://status.openai.com
-
-• Anthropic: Elevated errors affecting the Microsoft 365 connector
-  https://stspg.io/m0rbx38nmy1c
-
-• OpenAI: GPT-image-2.5 and 2.6 Sunburst &amp; Flare High error rate
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors affecting the Microsoft 365 connector on Nov 12, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xujm6h/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Elevated errors affecting the Microsoft 365 connector
-  https://status.openai.com
-
-• Anthropic: Elevated errors affecting the Microsoft 365 connector
-  https://stspg.io/m0rbx38nmy1c
-
-• OpenAI: GPT-image-2.5 and 2.6 Sunburst &amp; Flare High error rate
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Thu, 12 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261112-1930.mp3" length="1623397" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261112-1930</guid>
-      <itunes:duration>1:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
