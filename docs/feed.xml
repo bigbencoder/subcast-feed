@@ -11,7 +11,24 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 12 Dec 2026 19:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:00:36 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 13, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Codex `rust-v0.177.4`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.4]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Codex `rust-v0.177.4`
+  https://github.com/openai/codex/releases/tag/rust-v0.177.4]]></itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261213-0900.mp3" length="1220066" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261213-0900</guid>
+      <itunes:duration>1:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 12, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1422,57 +1439,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261114-0900.mp3" length="2837151" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261114-0900</guid>
       <itunes:duration>2:57</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 13, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Fable 5.2 launch resets disappeared after switching Ultra → Max (still an eligible plan), no warning
-  https://support.claude.com/en/articles/17506494
-  https://www.reddit.com/r/ClaudeAI/comments/1xvagbx/fable_52_launch_resets_disappeared_after/
-
-• Discussion Hub for new Claude incident: Elevated errors on claude.ai, the Claude API, and Claude Code on Nov 13, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xv7hxz/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Delayed Costs Data in the Compliance API
-  https://status.openai.com
-
-• Anthropic: Elevated errors on claude.ai, the Claude API, and Claude Code
-  https://status.anthropic.com
-
-• Anthropic: Elevated errors on claude.ai, Claude Code, and platform.claude.com
-  https://status.anthropic.com
-
-• opencode `v2.3.0`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.0]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Fable 5.2 launch resets disappeared after switching Ultra → Max (still an eligible plan), no warning
-  https://support.claude.com/en/articles/17506494
-  https://www.reddit.com/r/ClaudeAI/comments/1xvagbx/fable_52_launch_resets_disappeared_after/
-
-• Discussion Hub for new Claude incident: Elevated errors on claude.ai, the Claude API, and Claude Code on Nov 13, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xv7hxz/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Delayed Costs Data in the Compliance API
-  https://status.openai.com
-
-• Anthropic: Elevated errors on claude.ai, the Claude API, and Claude Code
-  https://status.anthropic.com
-
-• Anthropic: Elevated errors on claude.ai, Claude Code, and platform.claude.com
-  https://status.anthropic.com
-
-• opencode `v2.3.0`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.0]]></itunes:summary>
-      <pubDate>Fri, 13 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261113-1930.mp3" length="2088168" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261113-1930</guid>
-      <itunes:duration>2:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
