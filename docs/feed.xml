@@ -11,7 +11,32 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 14, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• DeepSeek-V4.1-Flash-1214 Update
+  https://api-docs.deepseek.com/updates
+  https://www.reddit.com/r/singularity/comments/1ykl6mq/deepseekv41flash1214_update/
+
+• OpenAI: Elevated error rates in ChatGPT, Codex
+  https://status.openai.com]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• DeepSeek-V4.1-Flash-1214 Update
+  https://api-docs.deepseek.com/updates
+  https://www.reddit.com/r/singularity/comments/1ykl6mq/deepseekv41flash1214_update/
+
+• OpenAI: Elevated error rates in ChatGPT, Codex
+  https://status.openai.com]]></itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 19:30:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261214-1930.mp3" length="1072945" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261214-1930</guid>
+      <itunes:duration>1:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 14, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1382,25 +1407,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261116-0900.mp3" length="2323479" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261116-0900</guid>
       <itunes:duration>2:25</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 15, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Claude Code 2.1.325: sandboxed Bash commands now follow the normal permission flow by default (how to get the old behavior back)
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.325
-  https://www.reddit.com/r/ClaudeCode/comments/1xwkvy3/claude_code_21325_sandboxed_bash_commands_now/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Claude Code 2.1.325: sandboxed Bash commands now follow the normal permission flow by default (how to get the old behavior back)
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.325
-  https://www.reddit.com/r/ClaudeCode/comments/1xwkvy3/claude_code_21325_sandboxed_bash_commands_now/]]></itunes:summary>
-      <pubDate>Sun, 15 Nov 2026 09:00:03 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261115-0900.mp3" length="2003740" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261115-0900</guid>
-      <itunes:duration>2:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
