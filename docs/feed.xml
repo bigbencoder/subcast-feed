@@ -11,7 +11,36 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 19:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:31 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 15, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated error rates across ChatGPT, Codex
+  https://status.openai.com
+
+• OpenAI: Delays opening and sharing files in ChatGPT
+  https://status.openai.com
+
+• Claude Code `v2.1.347`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.347]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated error rates across ChatGPT, Codex
+  https://status.openai.com
+
+• OpenAI: Delays opening and sharing files in ChatGPT
+  https://status.openai.com
+
+• Claude Code `v2.1.347`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.347]]></itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261215-0900.mp3" length="2636948" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261215-0900</guid>
+      <itunes:duration>2:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 14, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1376,37 +1405,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261116-1930.mp3" length="1135639" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261116-1930</guid>
       <itunes:duration>1:11</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 16, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2 on Nov 16, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xxjl2n/discussion_hub_for_new_claude_incident_elevated/
-
-• Anthropic: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2
-  https://stspg.io/n18qjkd7dt4q
-
-• OpenAI: Delayed Costs Data in the Compliance API
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2 on Nov 16, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xxjl2n/discussion_hub_for_new_claude_incident_elevated/
-
-• Anthropic: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2
-  https://stspg.io/n18qjkd7dt4q
-
-• OpenAI: Delayed Costs Data in the Compliance API
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Mon, 16 Nov 2026 09:00:01 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261116-0900.mp3" length="2323479" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261116-0900</guid>
-      <itunes:duration>2:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
