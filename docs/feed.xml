@@ -11,7 +11,48 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:30:20 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 15, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated errors with Responses API background mode
+  https://status.openai.com
+
+• Claude Code in VS Code now has a new UI
+  https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+  https://www.reddit.com/r/ClaudeCode/comments/1ylkryu/claude_code_in_vs_code_now_has_a_new_ui/
+
+• New: `/eval-builder`, turns your past PRs into a code review eval
+  https://github.com/anthropics/claude-code/releases
+  https://www.reddit.com/r/ClaudeCode/comments/1yldmct/new_evalbuilder_turns_your_past_prs_into_a_code/
+
+• Claude can now build Home Screen widgets (beta on Pro, Max and Ultra), and they can use your limits while the app is closed
+  https://claude.com/changelog/home-screen-widgets-from-claude
+  https://www.reddit.com/r/ClaudeAI/comments/1ylc8iv/claude_can_now_build_home_screen_widgets_beta_on/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Elevated errors with Responses API background mode
+  https://status.openai.com
+
+• Claude Code in VS Code now has a new UI
+  https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+  https://www.reddit.com/r/ClaudeCode/comments/1ylkryu/claude_code_in_vs_code_now_has_a_new_ui/
+
+• New: `/eval-builder`, turns your past PRs into a code review eval
+  https://github.com/anthropics/claude-code/releases
+  https://www.reddit.com/r/ClaudeCode/comments/1yldmct/new_evalbuilder_turns_your_past_prs_into_a_code/
+
+• Claude can now build Home Screen widgets (beta on Pro, Max and Ultra), and they can use your limits while the app is closed
+  https://claude.com/changelog/home-screen-widgets-from-claude
+  https://www.reddit.com/r/ClaudeAI/comments/1ylc8iv/claude_can_now_build_home_screen_widgets_beta_on/]]></itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 19:30:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261215-1930.mp3" length="2018368" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261215-1930</guid>
+      <itunes:duration>2:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 15, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1374,37 +1415,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261117-0900.mp3" length="3511737" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261117-0900</guid>
       <itunes:duration>3:39</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 16, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Claude unable to join meetings on Nov 16, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xxrt7p/discussion_hub_for_new_claude_incident_claude/
-
-• Anthropic: Claude unable to join meetings
-  https://stspg.io/01qq3kzyyqzl
-
-• Anthropic: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2
-  https://status.anthropic.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Claude unable to join meetings on Nov 16, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xxrt7p/discussion_hub_for_new_claude_incident_claude/
-
-• Anthropic: Claude unable to join meetings
-  https://stspg.io/01qq3kzyyqzl
-
-• Anthropic: Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2
-  https://status.anthropic.com]]></itunes:summary>
-      <pubDate>Mon, 16 Nov 2026 19:30:03 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261116-1930.mp3" length="1135639" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261116-1930</guid>
-      <itunes:duration>1:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
