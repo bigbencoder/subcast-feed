@@ -11,7 +11,36 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:30:14 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 17, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Claude Code `v2.1.352`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+
+• OpenAI: Elevated errors with ChatGPT conversations
+  https://status.openai.com
+
+• opencode `v2.6.1`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.1]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Claude Code `v2.1.352`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+
+• OpenAI: Elevated errors with ChatGPT conversations
+  https://status.openai.com
+
+• opencode `v2.6.1`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.1]]></itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261217-1930.mp3" length="1480455" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261217-1930</guid>
+      <itunes:duration>1:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 17, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1308,37 +1337,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261119-0900.mp3" length="2917817" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261119-0900</guid>
       <itunes:duration>3:02</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 18, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• OpenAI: Costs API data is delayed
-  https://status.openai.com
-
-• OpenAI: Elevated conversation errors for Free and Go users
-  https://status.openai.com
-
-• Ghost in the Droid 1.6: Claude Code gets 100+ Android skills, a reworked Skill Hub and captcha solving with a human in the loop
-  https://github.com/ghost-in-the-droid/android-agent/releases
-  https://www.reddit.com/r/ClaudeCode/comments/1xzhdzo/ghost_in_the_droid_16_claude_code_gets_100/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• OpenAI: Costs API data is delayed
-  https://status.openai.com
-
-• OpenAI: Elevated conversation errors for Free and Go users
-  https://status.openai.com
-
-• Ghost in the Droid 1.6: Claude Code gets 100+ Android skills, a reworked Skill Hub and captcha solving with a human in the loop
-  https://github.com/ghost-in-the-droid/android-agent/releases
-  https://www.reddit.com/r/ClaudeCode/comments/1xzhdzo/ghost_in_the_droid_16_claude_code_gets_100/]]></itunes:summary>
-      <pubDate>Wed, 18 Nov 2026 19:30:03 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261118-1930.mp3" length="1276491" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261118-1930</guid>
-      <itunes:duration>1:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
