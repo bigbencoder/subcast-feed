@@ -11,7 +11,58 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 16 Dec 2026 19:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:38 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 17, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Claude Code 2.1.349 raises the default subagent limit from 20 to 64 at once
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+  https://www.reddit.com/r/ClaudeAI/comments/1ymwkb3/claude_code_21349_raises_the_default_subagent/
+
+• opencode `v2.6.0`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.0
+
+• Ollama `v0.40.23`
+  https://github.com/ollama/ollama/releases/tag/v0.40.23
+
+• Claude Code `v2.1.351`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.351
+
+• Claude Code `v2.1.350`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.350
+
+• Anthropic released an official Rust SDK for the Claude API
+  https://github.com/anthropics/anthropic-sdk-rust
+  https://www.reddit.com/r/ClaudeAI/comments/1ymt7pt/anthropic_released_an_official_rust_sdk_for_the/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Claude Code 2.1.349 raises the default subagent limit from 20 to 64 at once
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+  https://www.reddit.com/r/ClaudeAI/comments/1ymwkb3/claude_code_21349_raises_the_default_subagent/
+
+• opencode `v2.6.0`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.0
+
+• Ollama `v0.40.23`
+  https://github.com/ollama/ollama/releases/tag/v0.40.23
+
+• Claude Code `v2.1.351`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.351
+
+• Claude Code `v2.1.350`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.350
+
+• Anthropic released an official Rust SDK for the Claude API
+  https://github.com/anthropics/anthropic-sdk-rust
+  https://www.reddit.com/r/ClaudeAI/comments/1ymt7pt/anthropic_released_an_official_rust_sdk_for_the/]]></itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 09:00:05 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261217-0900.mp3" length="4137839" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261217-0900</guid>
+      <itunes:duration>4:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 16, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1288,83 +1339,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261118-1930.mp3" length="1276491" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261118-1930</guid>
       <itunes:duration>1:20</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 18, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors affecting the Google Docs connector on Nov 18, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xz22sy/discussion_hub_for_new_claude_incident_elevated/
-
-• Codex `rust-v0.170.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.170.0
-
-• Anthropic: Elevated errors affecting the Google Docs connector
-  https://status.anthropic.com
-
-• opencode `v2.3.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.2
-
-• opencode `v2.3.1`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.1
-
-• Claude Code `v2.1.327`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.327
-
-• Codex `rust-v0.169.1`
-  https://github.com/openai/codex/releases/tag/rust-v0.169.1
-
-• Anthropic: Some users unable to sign in with Apple on claude.ai and the Claude iOS app
-  https://status.anthropic.com
-
-• Anthropic added linked billing to the Claude Platform (beta): users of third-party tools can pay for Claude usage from their own org, no API key sharing
-  https://claude.com/resources/articles/linked-billing-on-claude-platform
-  https://www.reddit.com/r/ClaudeAI/comments/1xz6tqj/anthropic_added_linked_billing_to_the_claude/
-
-• Claude Code on desktop can now drive an iPhone Duo in the iOS simulator
-  https://code.claude.com/docs/en/desktop-ios-simulator
-  https://www.reddit.com/r/ClaudeCode/comments/1xz1ft7/claude_code_on_desktop_can_now_drive_an_iphone/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors affecting the Google Docs connector on Nov 18, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1xz22sy/discussion_hub_for_new_claude_incident_elevated/
-
-• Codex `rust-v0.170.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.170.0
-
-• Anthropic: Elevated errors affecting the Google Docs connector
-  https://status.anthropic.com
-
-• opencode `v2.3.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.2
-
-• opencode `v2.3.1`
-  https://github.com/anomalyco/opencode/releases/tag/v2.3.1
-
-• Claude Code `v2.1.327`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.327
-
-• Codex `rust-v0.169.1`
-  https://github.com/openai/codex/releases/tag/rust-v0.169.1
-
-• Anthropic: Some users unable to sign in with Apple on claude.ai and the Claude iOS app
-  https://status.anthropic.com
-
-• Anthropic added linked billing to the Claude Platform (beta): users of third-party tools can pay for Claude usage from their own org, no API key sharing
-  https://claude.com/resources/articles/linked-billing-on-claude-platform
-  https://www.reddit.com/r/ClaudeAI/comments/1xz6tqj/anthropic_added_linked_billing_to_the_claude/
-
-• Claude Code on desktop can now drive an iPhone Duo in the iOS simulator
-  https://code.claude.com/docs/en/desktop-ios-simulator
-  https://www.reddit.com/r/ClaudeCode/comments/1xz1ft7/claude_code_on_desktop_can_now_drive_an_iphone/]]></itunes:summary>
-      <pubDate>Wed, 18 Nov 2026 09:00:02 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261118-0900.mp3" length="4777317" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261118-0900</guid>
-      <itunes:duration>4:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
