@@ -11,7 +11,64 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 09:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:30:18 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 18, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• openai-models: `gpt-live-1.2`
+  https://platform.openai.com/docs/models
+
+• Discussion Hub for new Claude incident: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2 on Dec 18, 2026
+  https://stspg.io/k6r9sjm5jcsg
+  https://www.reddit.com/r/ClaudeAI/comments/1yny81y/discussion_hub_for_new_claude_incident_elevated/
+
+• Daybreak Cybersecurity flag gets triggered on normal development
+  https://github.com/openai/codex/releases
+  https://www.reddit.com/r/codex/comments/1ynwssv/daybreak_cybersecurity_flag_gets_triggered_on/
+
+• OpenAI: Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)
+  https://status.openai.com
+
+• Anthropic: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2
+  https://status.anthropic.com
+
+• OpenAI: Issue creating new support requests
+  https://status.openai.com
+
+• opencode `v2.6.4`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.4]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• openai-models: `gpt-live-1.2`
+  https://platform.openai.com/docs/models
+
+• Discussion Hub for new Claude incident: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2 on Dec 18, 2026
+  https://stspg.io/k6r9sjm5jcsg
+  https://www.reddit.com/r/ClaudeAI/comments/1yny81y/discussion_hub_for_new_claude_incident_elevated/
+
+• Daybreak Cybersecurity flag gets triggered on normal development
+  https://github.com/openai/codex/releases
+  https://www.reddit.com/r/codex/comments/1ynwssv/daybreak_cybersecurity_flag_gets_triggered_on/
+
+• OpenAI: Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)
+  https://status.openai.com
+
+• Anthropic: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2
+  https://status.anthropic.com
+
+• OpenAI: Issue creating new support requests
+  https://status.openai.com
+
+• opencode `v2.6.4`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.4]]></itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 19:30:04 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261218-1930.mp3" length="1864977" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261218-1930</guid>
+      <itunes:duration>1:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 18, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1324,31 +1381,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261125-0900.mp3" length="4708772" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261125-0900</guid>
       <itunes:duration>4:54</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 19, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2 on Nov 19, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1y04z2a/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Elevated error rates for gpt-6 Luna API requests
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2 on Nov 19, 2026
-  https://status.claude.com/
-  https://www.reddit.com/r/ClaudeAI/comments/1y04z2a/discussion_hub_for_new_claude_incident_elevated/
-
-• OpenAI: Elevated error rates for gpt-6 Luna API requests
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Thu, 19 Nov 2026 19:30:02 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261119-1930.mp3" length="623639" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261119-1930</guid>
-      <itunes:duration>0:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
