@@ -11,7 +11,50 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 19:30:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:01:26 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 18, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Mistral drops 5 Flash and Nano, nearly matching DeepSeek V4.1 and topping open-weight cyber benchmarks
+  https://mistral.ai/news/mistral-5/
+  https://www.reddit.com/r/singularity/comments/1ynavhm/mistral_drops_5_flash_and_nano_nearly_matching/
+
+• Ollama `v0.40.24`
+  https://github.com/ollama/ollama/releases/tag/v0.40.24
+
+• OpenAI: Issue creating new support requests
+  https://status.openai.com
+
+• Codex `rust-v0.179.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.179.0
+
+• opencode `v2.6.3`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.3]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Mistral drops 5 Flash and Nano, nearly matching DeepSeek V4.1 and topping open-weight cyber benchmarks
+  https://mistral.ai/news/mistral-5/
+  https://www.reddit.com/r/singularity/comments/1ynavhm/mistral_drops_5_flash_and_nano_nearly_matching/
+
+• Ollama `v0.40.24`
+  https://github.com/ollama/ollama/releases/tag/v0.40.24
+
+• OpenAI: Issue creating new support requests
+  https://status.openai.com
+
+• Codex `rust-v0.179.0`
+  https://github.com/openai/codex/releases/tag/rust-v0.179.0
+
+• opencode `v2.6.3`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.3]]></itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 09:00:01 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261218-0900.mp3" length="4185487" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261218-0900</guid>
+      <itunes:duration>4:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 17, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1306,37 +1349,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261119-1930.mp3" length="623639" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261119-1930</guid>
       <itunes:duration>0:39</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 19, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Gemini 4 Neon is out now, including on Pro plans, sits between Hydrogen and Carbon at $3 / $15 per 1M tokens
-  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
-  https://www.reddit.com/r/singularity/comments/1xzqlv8/gemini_4_neon_is_out_now_including_on_pro_plans/
-
-• Anthropic: Claude unable to join meetings
-  https://status.anthropic.com
-
-• Claude Code `v2.1.328`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.328]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Gemini 4 Neon is out now, including on Pro plans, sits between Hydrogen and Carbon at $3 / $15 per 1M tokens
-  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
-  https://www.reddit.com/r/singularity/comments/1xzqlv8/gemini_4_neon_is_out_now_including_on_pro_plans/
-
-• Anthropic: Claude unable to join meetings
-  https://status.anthropic.com
-
-• Claude Code `v2.1.328`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.328]]></itunes:summary>
-      <pubDate>Thu, 19 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261119-0900.mp3" length="2917817" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261119-0900</guid>
-      <itunes:duration>3:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
