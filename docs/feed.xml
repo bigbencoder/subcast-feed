@@ -11,7 +11,46 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 19:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:31 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 19, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• OpenAI: Issues with Codex reviews, ChatGPT Automations, and API webhooks
+  https://status.openai.com
+
+• Claude Code `v2.1.353`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.353
+
+• Pro Plan Holders can now create their own Claude Profiles and Usernames
+  https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
+  https://www.reddit.com/r/ClaudeAI/comments/1yoa2ol/pro_plan_holders_can_now_create_their_own_claude/
+
+• OpenAI has made Skydive available on Windows
+  https://openai.com/index/meet-skydive/
+  https://www.reddit.com/r/singularity/comments/1yo7qcg/openai_has_made_skydive_available_on_windows/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• OpenAI: Issues with Codex reviews, ChatGPT Automations, and API webhooks
+  https://status.openai.com
+
+• Claude Code `v2.1.353`
+  https://github.com/anthropics/claude-code/releases/tag/v2.1.353
+
+• Pro Plan Holders can now create their own Claude Profiles and Usernames
+  https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
+  https://www.reddit.com/r/ClaudeAI/comments/1yoa2ol/pro_plan_holders_can_now_create_their_own_claude/
+
+• OpenAI has made Skydive available on Windows
+  https://openai.com/index/meet-skydive/
+  https://www.reddit.com/r/singularity/comments/1yo7qcg/openai_has_made_skydive_available_on_windows/]]></itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 09:00:04 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261219-0900.mp3" length="3322401" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261219-0900</guid>
+      <itunes:duration>3:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 18, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1308,79 +1347,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261125-1930.mp3" length="1278163" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261125-1930</guid>
       <itunes:duration>1:20</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 25, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for multiple models on Nov 25, 2026
-  https://stspg.io/z0c74vfltddb
-  https://www.reddit.com/r/ClaudeAI/comments/1y4zcv7/discussion_hub_for_new_claude_incident_elevated/
-
-• openai-models: `gpt-live-1.1`
-  https://platform.openai.com/docs/models
-
-• Claude Code `v2.1.332`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.332
-
-• Anthropic: Elevated errors for Claude Haiku 5.5
-  https://status.anthropic.com
-
-• Ollama `v0.40.18`
-  https://github.com/ollama/ollama/releases/tag/v0.40.18
-
-• Anthropic: Claude for Microsoft 365 add-in missing for some users
-  https://stspg.io/ffdq2qfv8frk
-
-• Codex `rust-v0.172.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.172.0
-
-• Claude Code `v2.1.331`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.331
-
-• OpenAI: Elevated errors with GPT-6 conversations on paid ChatGPT plans
-  https://status.openai.com
-
-• opencode `v2.4.1`
-  https://github.com/anomalyco/opencode/releases/tag/v2.4.1]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• Discussion Hub for new Claude incident: Elevated errors for multiple models on Nov 25, 2026
-  https://stspg.io/z0c74vfltddb
-  https://www.reddit.com/r/ClaudeAI/comments/1y4zcv7/discussion_hub_for_new_claude_incident_elevated/
-
-• openai-models: `gpt-live-1.1`
-  https://platform.openai.com/docs/models
-
-• Claude Code `v2.1.332`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.332
-
-• Anthropic: Elevated errors for Claude Haiku 5.5
-  https://status.anthropic.com
-
-• Ollama `v0.40.18`
-  https://github.com/ollama/ollama/releases/tag/v0.40.18
-
-• Anthropic: Claude for Microsoft 365 add-in missing for some users
-  https://stspg.io/ffdq2qfv8frk
-
-• Codex `rust-v0.172.0`
-  https://github.com/openai/codex/releases/tag/rust-v0.172.0
-
-• Claude Code `v2.1.331`
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.331
-
-• OpenAI: Elevated errors with GPT-6 conversations on paid ChatGPT plans
-  https://status.openai.com
-
-• opencode `v2.4.1`
-  https://github.com/anomalyco/opencode/releases/tag/v2.4.1]]></itunes:summary>
-      <pubDate>Wed, 25 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261125-0900.mp3" length="4708772" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261125-0900</guid>
-      <itunes:duration>4:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
