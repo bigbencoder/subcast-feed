@@ -11,7 +11,40 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:30:15 +0000</lastBuildDate>
+    <item>
+      <title>Afternoon Standup — December 19, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• Discussion Hub for new Claude incident: Some users unable to sign in with Apple on the Claude iOS app on Dec 19, 2026
+  https://stspg.io/l42xrw8rf59h
+  https://www.reddit.com/r/ClaudeAI/comments/1yotkzl/discussion_hub_for_new_claude_incident_some_users/
+
+• Anthropic: Some users unable to sign in with Apple on the Claude iOS app
+  https://stspg.io/l42xrw8rf59h
+
+• You can now hook Claude Code into Minecraft mod maker MCreator
+  https://mcreator.net/node/125723
+  https://www.reddit.com/r/ClaudeAI/comments/1yorb4a/you_can_now_hook_claude_code_into_minecraft_mod/]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• Discussion Hub for new Claude incident: Some users unable to sign in with Apple on the Claude iOS app on Dec 19, 2026
+  https://stspg.io/l42xrw8rf59h
+  https://www.reddit.com/r/ClaudeAI/comments/1yotkzl/discussion_hub_for_new_claude_incident_some_users/
+
+• Anthropic: Some users unable to sign in with Apple on the Claude iOS app
+  https://stspg.io/l42xrw8rf59h
+
+• You can now hook Claude Code into Minecraft mod maker MCreator
+  https://mcreator.net/node/125723
+  https://www.reddit.com/r/ClaudeAI/comments/1yorb4a/you_can_now_hook_claude_code_into_minecraft_mod/]]></itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 19:30:03 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261219-1930.mp3" length="1162388" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-afternoon-20261219-1930</guid>
+      <itunes:duration>1:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Standup — December 19, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1318,35 +1351,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261126-0900.mp3" length="2900680" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-morning-20261126-0900</guid>
       <itunes:duration>3:01</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Afternoon Standup — November 25, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• OpenAI: Elevated errors with Codex GitHub reviews and pull request merges
-  https://status.openai.com
-
-• OpenAI: ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors
-  https://status.openai.com
-
-• OpenAI: User error rates accross plans elevated
-  https://status.openai.com]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• OpenAI: Elevated errors with Codex GitHub reviews and pull request merges
-  https://status.openai.com
-
-• OpenAI: ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors
-  https://status.openai.com
-
-• OpenAI: User error rates accross plans elevated
-  https://status.openai.com]]></itunes:summary>
-      <pubDate>Wed, 25 Nov 2026 19:30:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261125-1930.mp3" length="1278163" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-afternoon-20261125-1930</guid>
-      <itunes:duration>1:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
