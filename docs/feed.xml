@@ -11,7 +11,42 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 19 Dec 2026 19:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:28 +0000</lastBuildDate>
+    <item>
+      <title>Morning Standup — December 20, 2026</title>
+      <description><![CDATA[Sources for this episode:
+
+• opencode `v2.6.6`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.6
+
+• OpenAI: Elevated errors and latency across several APIs
+  https://status.openai.com
+
+• opencode `v2.6.5`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.5
+
+• Ollama `v0.40.25`
+  https://github.com/ollama/ollama/releases/tag/v0.40.25]]></description>
+      <itunes:summary><![CDATA[Sources for this episode:
+
+• opencode `v2.6.6`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.6
+
+• OpenAI: Elevated errors and latency across several APIs
+  https://status.openai.com
+
+• opencode `v2.6.5`
+  https://github.com/anomalyco/opencode/releases/tag/v2.6.5
+
+• Ollama `v0.40.25`
+  https://github.com/ollama/ollama/releases/tag/v0.40.25]]></itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 09:00:01 +0000</pubDate>
+      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261220-0900.mp3" length="3376318" type="audio/mpeg"/>
+      <guid isPermaLink="false">subcast-morning-20261220-0900</guid>
+      <itunes:duration>3:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Afternoon Standup — December 19, 2026</title>
       <description><![CDATA[Sources for this episode:
@@ -1326,31 +1361,6 @@
       <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-afternoon-20261126-1930.mp3" length="1776370" type="audio/mpeg"/>
       <guid isPermaLink="false">subcast-afternoon-20261126-1930</guid>
       <itunes:duration>1:51</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Standup — November 26, 2026</title>
-      <description><![CDATA[Sources for this episode:
-
-• opencode `v2.4.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.4.2
-
-• MCP servers can now ship their own skills to Claude Code (public beta). In 2.1.332 they show up in the / menu as server:skill
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.332
-  https://www.reddit.com/r/ClaudeCode/comments/1y5p5n2/mcp_servers_can_now_ship_their_own_skills_to/]]></description>
-      <itunes:summary><![CDATA[Sources for this episode:
-
-• opencode `v2.4.2`
-  https://github.com/anomalyco/opencode/releases/tag/v2.4.2
-
-• MCP servers can now ship their own skills to Claude Code (public beta). In 2.1.332 they show up in the / menu as server:skill
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.332
-  https://www.reddit.com/r/ClaudeCode/comments/1y5p5n2/mcp_servers_can_now_ship_their_own_skills_to/]]></itunes:summary>
-      <pubDate>Thu, 26 Nov 2026 09:00:05 +0000</pubDate>
-      <enclosure url="https://bigbencoder.github.io/subcast-feed/audio/standup-morning-20261126-0900.mp3" length="2900680" type="audio/mpeg"/>
-      <guid isPermaLink="false">subcast-morning-20261126-0900</guid>
-      <itunes:duration>3:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
